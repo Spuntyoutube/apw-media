@@ -40,12 +40,17 @@ def _regex():
     return _rx
 
 def phonemes(k, text, lang='en-gb'):
-    out, pos = [], 0
-    for m in _regex().finditer(text):
-        if m.start() > pos: out.append(k.tokenizer.phonemize(text[pos:m.start()], lang))
-        out.append(LEX[m.group(1)] + ('z' if m.group(2) else '')); pos = m.end()
-    if pos < len(text): out.append(k.tokenizer.phonemize(text[pos:], lang))
-    return ' '.join(p.strip() for p in out if p.strip())
+    """phonemize the whole sentence with a placeholder word for each lexicon name (keeps natural prosody and
+    articles like 'a' intact), then swap each placeholder's phonemes for the name's exact IPA"""
+    subs = []
+    def rep(m):
+        subs.append(LEX[m.group(1)] + ('z' if m.group(2) else '')); return 'Qwerty' + ("'s" if m.group(2) else '')
+    ph = k.tokenizer.phonemize(_regex().sub(rep, text), lang)
+    pat = r"kj[ˈˌ]?uːw[ˈˌ]?ɜːti(z)?"
+    assert len(re.findall(pat, ph)) == len(subs), ('placeholder mismatch', text, ph)
+    it = iter(subs)
+    out = re.sub(pat, lambda m: next(it), ph)
+    return out
 
 def say(k, text, voice='bm_george', speed=1.0, lang='en-gb'):
     """returns trimmed audio, sample rate"""
