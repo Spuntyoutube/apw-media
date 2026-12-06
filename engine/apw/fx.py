@@ -203,8 +203,8 @@ class Globe:
         c.drawCircle(W/2, self.cy, R, shade)
         if self.kicker or self.title:
             a = eout(prog(t, 0.3, 0.5))
-            text(c, self.kicker.upper(), W/2, SAFE_Y + 40, 24, GOLD, a, 'ExtraBold', 0.25, align='c')
-            text(c, self.title, W/2, SAFE_Y + 96, 52, WHITE, a, 'Black', align='c')
+            text(c, self.kicker.upper(), W/2, SAFE_Y + 22, 24, GOLD, a, 'ExtraBold', 0.25, align='c')
+            text(c, self.title, W/2, SAFE_Y + 112, 52, WHITE, a, 'Black', align='c')
         text(c, self.credit, W - SAFE_X, H - SAFE_Y + 22, 15, (210, 216, 226), 0.6, 'Medium', align='r', shadow=False)
         if t < 0.3: c.drawRect(skia.Rect.MakeWH(W, H), paint((0, 0, 0), 1 - t/0.3))
     def render(self, out, preview=None): render(self.draw, self.dur, out, preview)

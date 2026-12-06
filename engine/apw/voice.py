@@ -32,6 +32,24 @@ LEX = {
     'Wagner': 'vˈɑːɡnə',
     'Ouagadougou': 'wˌɑːɡədˈuːɡuː',
     'Bishoftu': 'bɪʃˈɒftuː',
+    # Sudan (Sudanese Arabic; checked against news-anchor usage)
+    'Hemedti': 'hɛmˈɛdti',          # heh-MED-tee
+    'Dagalo': 'dˈɑːɡaləʊ',          # DAH-ga-lo
+    'Burhan': 'bʊəhˈɑːn',           # boor-HAAN
+    'Darfur': 'dɑːfˈʊə',            # dar-FOOR
+    'Janjaweed': 'dʒˈandʒawiːd',    # JAN-ja-weed
+    'Bashir': 'baʃˈɪə',             # ba-SHEER
+    'Jebel': 'dʒˈɛbɛl',             # JEH-bel
+    'Amer': 'ˈɑːmɛɹ',               # AH-mer
+    'Songo': 'sˈɒŋɡəʊ',
+    'Fattah': 'fatˈɑː',             # fat-TAH
+    'Abdel': 'ˈabdɛl',
+    'Swissaid': 'swˈɪseɪd',         # SWISS-aid
+    'Meroe': 'mˈɛɹəʊeɪ',            # MEH-ro-ay
+    'Fasher': 'fˈɑːʃə',             # El FAH-sher
+    'Obeid': 'əbˈeɪd',              # El o-BAYD
+    'Kordofan': 'kˌɔːdəfˈɑːn',      # kor-do-FAHN
+    'ACLED': 'ˈæklɛd',              # AK-led
 }
 _rx = None
 def _regex():
