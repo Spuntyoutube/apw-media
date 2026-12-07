@@ -50,6 +50,32 @@ LEX = {
     'Obeid': 'əbˈeɪd',              # El o-BAYD
     'Kordofan': 'kˌɔːdəfˈɑːn',      # kor-do-FAHN
     'ACLED': 'ˈæklɛd',              # AK-led
+    # DR Congo / Great Lakes (French/Lingala/Swahili place names; checked against regional broadcast usage)
+    'Tshisekedi': 'tʃˌiːsɛkˈɛdi',   # chee-seh-KEH-dee
+    'Félix': 'fˈeɪliks',
+    'Kagame': 'kaɡˈɑːmeɪ',         # ka-GAH-may
+    'Kabila': 'kabˈiːla',           # ka-BEE-la
+    'Kinshasa': 'kɪnʃˈɑːsa',
+    'Kigali': 'kɪɡˈɑːli',
+    'Goma': 'ɡˈəʊma',
+    'Kivu': 'kˈiːvuː',
+    'Uvira': 'uːvˈiːɹa',
+    'Luvungi': 'luːvˈuŋɡi',
+    'Rubaya': 'ɹuːbˈaja',
+    'Manono': 'manˈəʊnəʊ',
+    'Lubumbashi': 'lˌuːbʊmbˈɑːʃi',
+    'Mutanda': 'muːtˈanda',
+    'Kamoto': 'kamˈəʊtəʊ',
+    'Tenke': 'tˈɛŋkeɪ',
+    'Fungurume': 'fˌʊŋɡuːɹˈuːmeɪ',
+    'Gécamines': 'ʒˌeɪkamˈiːn',     # zhay-ka-MEEN (French)
+    'Nangaa': 'nanɡˈɑː',
+    'Corneille': 'kɔːnˈeɪ',
+    'Lobito': 'luːbˈiːtuː',         # Portuguese: loo-BEE-too
+    'Mota': 'mˈəʊta',
+    'Engil': 'ɛnʒˈiːl',
+    'Inga': 'ˈɪŋɡa',
+    'KoBold': 'kˈəʊbəʊld',
 }
 _rx = None
 def _regex():
