@@ -1,0 +1,15 @@
+NBE|d/dc/Ethiopian_National_Bank.jpg|t
+ADD|6/6e/AddisView.jpg|t
+SKY|3/33/Addis_Ababa_skyline.jpg|t
+SUN|8/8b/Sunset_on_the_rising_city%2C_Addis_Ababa_-_Flickr_-_jeanotr.jpg|t
+GOP|d/d6/Golden_opportunities_in_Ethiopia_%288757866414%29.jpg|t
+BAG|9/9e/Thousands_of_bean_bags.jpg|t
+SIF|b/b3/Sifting_good_beans_from_bad.jpg|t
+TLA|e/e6/Tigray_Landscape_%2853009331742%29.jpg|t
+CAX|2/29/Central_Axum%2C_Tigray.jpg|t
+TNK|5/59/A_destroyed_tank_in_Axum%2C_Tigray_-_June_2021.png|o
+GLD|a/af/Gold_bullion_bars.jpg|t
+SEN|a/af/Artisanal_gold_miners-_Eastern_Senegal.jpg|t
+BNK|4/47/Baknote_of_Ethiopia.jpg|t
+CGO|0/0a/Ethiopian_Cargo_Airlines_%28ET-AVN%29_Boeing_777-F60_VGHS.jpg|t
+HIK|7/7d/Hiking_in_Tigray%2C_Ethiopia_%2850546118118%29.jpg|t

@@ -298,7 +298,7 @@ def lookat(value, caption, dur=4.0, color=GOLD, sub='', circle=True):
         c.save(); c.translate(W/2, H/2 + 40); c.scale(0.6 + 0.4*u + 0.03*t/dur, 0.6 + 0.4*u + 0.03*t/dur); c.translate(-W/2, -(H/2 + 40))
         text(c, value, W/2, H/2 + 110, size, WHITE, a, 'Black', align='c')
         c.restore()
-        if circle: scribble(c, W/2, H/2 + 10, wv/2 + 80, size*0.62, prog(t, 0.6, 0.6), color, 8, seed=len(value))
+        if circle: scribble(c, W/2, H/2 + 10, min(wv/2 + 80, (W/2 - 30)/1.12), size*0.62, prog(t, 0.6, 0.6), color, 8, seed=len(value))
         text(c, caption, W/2, H/2 + 300, 46, color, clamp(prog(t, 0.9, 0.4)), 'ExtraBold', align='c')
         if sub: text(c, sub, W/2, H/2 + 360, 32, MUTED, clamp(prog(t, 1.2, 0.4)), 'SemiBold', align='c')
     return Card(dur, d)
