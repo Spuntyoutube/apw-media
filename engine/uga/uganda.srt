@@ -1,0 +1,616 @@
+1
+00:00:00,600 --> 00:00:04,324
+On the 2nd of December,
+Kenya became an oil producer.
+
+2
+00:00:04,764 --> 00:00:09,902
+President William Ruto switched on the
+first commercial wells in Turkana, fourteen
+
+3
+00:00:09,922 --> 00:00:12,481
+years after oil was found there.
+
+4
+00:00:12,921 --> 00:00:18,374
+Next door, Uganda found its
+oil in 2006. Six years earlier.
+
+5
+00:00:18,814 --> 00:00:26,197
+It has built one of the longest oil pipelines
+in Africa, a $5.6 billion steel artery
+
+6
+00:00:26,217 --> 00:00:29,436
+running 1,400 km to the Indian Ocean.
+
+7
+00:00:29,876 --> 00:00:32,023
+The pipeline is almost finished.
+
+8
+00:00:32,463 --> 00:00:36,324
+But Uganda still has not pumped
+a single commercial barrel.
+
+9
+00:00:36,764 --> 00:00:44,311
+Its energy minister promised first oil this
+month. Her own regulators say June 2027.
+
+10
+00:00:44,751 --> 00:00:50,017
+So what went wrong, who is paying for it,
+and will Uganda's oil ever make the money
+
+11
+00:00:50,037 --> 00:00:50,950
+it was promised?
+
+12
+00:00:57,270 --> 00:01:02,661
+Uganda's oil sits under the Albertine
+Graben, a rift valley on the border with
+
+13
+00:01:02,681 --> 00:01:04,207
+Congo, around Lake Albert.
+
+14
+00:01:04,507 --> 00:01:11,316
+There are about 6.65 billion barrels in
+the ground. About 1.65 billion are thought
+
+15
+00:01:11,336 --> 00:01:12,779
+to be recoverable.
+
+16
+00:01:13,079 --> 00:01:14,887
+Two projects will pump it.
+
+17
+00:01:15,187 --> 00:01:21,826
+Tilenga, run by the French giant TotalEnergies,
+lies largely inside Murchison Falls,
+
+18
+00:01:21,846 --> 00:01:24,045
+Uganda's biggest national park.
+
+19
+00:01:24,345 --> 00:01:28,911
+Kingfisher, run by China's CNOOC,
+sits on the shore of Lake Albert.
+
+20
+00:01:29,211 --> 00:01:35,124
+Together they are meant to reach about
+230,000 barrels a day at their peak.
+
+21
+00:01:35,424 --> 00:01:40,958
+But Uganda is landlocked. The nearest
+sea is more than 1,000 km away.
+
+22
+00:01:41,258 --> 00:01:43,386
+So the oil needs a way out.
+
+23
+00:01:46,506 --> 00:01:51,366
+That way out is the East African
+Crude Oil Pipeline, known as EACOP.
+
+24
+00:01:51,666 --> 00:01:59,740
+It starts at Kabaale, in Hoima district,
+and runs 1,443 km to a marine terminal near
+
+25
+00:01:59,760 --> 00:02:01,764
+Tanga, on Tanzania's coast.
+
+26
+00:02:02,064 --> 00:02:11,679
+Only 296 km are in Uganda. The other 1,147
+run through Tanzania, curving south of
+
+27
+00:02:11,699 --> 00:02:12,964
+Lake Victoria.
+
+28
+00:02:13,264 --> 00:02:15,938
+There is a reason it is unusual.
+
+29
+00:02:16,238 --> 00:02:21,797
+Uganda's crude is waxy. It
+turns solid at around 40°C.
+
+30
+00:02:22,097 --> 00:02:27,969
+So the pipe has to be insulated, buried and
+heated with electricity, to keep the oil
+
+31
+00:02:27,989 --> 00:02:31,283
+at about 50°C all the way to the coast.
+
+32
+00:02:31,583 --> 00:02:36,148
+When it runs, it will be the longest
+heated crude oil pipeline in the world.
+
+33
+00:02:36,448 --> 00:02:45,690
+It has six pumping stations and can carry
+216,000 barrels a day, rising to 246,000.
+
+34
+00:02:45,990 --> 00:02:52,274
+The owners are TotalEnergies with 62%,
+Uganda's state oil company and Tanzania's
+
+35
+00:02:52,294 --> 00:02:55,951
+with 15% each, and CNOOC with eight.
+
+36
+00:02:59,071 --> 00:03:03,307
+Uganda has been promising
+first oil for a very long time.
+
+37
+00:03:03,607 --> 00:03:13,369
+Around 2018, then 2020. After the final
+investment decision in February 2022, the
+
+38
+00:03:13,389 --> 00:03:15,627
+target was 2025.
+
+39
+00:03:15,927 --> 00:03:23,989
+In October 2023, the energy minister told
+Parliament Uganda was on track for the end
+
+40
+00:03:24,009 --> 00:03:25,067
+of 2025.
+
+41
+00:03:25,367 --> 00:03:35,592
+In May 2025, it became June
+2026. In March 2026, July 2026.
+
+42
+00:03:35,892 --> 00:03:43,062
+Then the pipeline was meant to open on the
+1st of October 2026, with a first export
+
+43
+00:03:43,082 --> 00:03:44,331
+cargo that month.
+
+44
+00:03:44,631 --> 00:03:46,652
+That did not happen either.
+
+45
+00:03:46,952 --> 00:03:52,774
+In September, officials told Parliament the
+pipeline would be ready to receive crude
+
+46
+00:03:52,794 --> 00:03:59,066
+by mid December, but that commercial
+production would only start before the end of
+
+47
+00:03:59,086 --> 00:03:59,965
+June 2027.
+
+48
+00:04:00,265 --> 00:04:06,190
+The regulator blamed the war in Iran. Parts
+for metering, electrical instruments and
+
+49
+00:04:06,210 --> 00:04:10,306
+telecoms got stuck in disrupted
+Middle East supply chains.
+
+50
+00:04:10,606 --> 00:04:16,770
+Then, on the 25th of November, Energy
+Minister Monica Musenero went the other way.
+
+51
+00:04:17,070 --> 00:04:22,409
+We've been chasing first oil, she said. We
+can't be chasing it forever. Next week we
+
+52
+00:04:22,429 --> 00:04:24,753
+shall be entering the first oil month.
+
+53
+00:04:27,873 --> 00:04:30,247
+So where do things actually stand?
+
+54
+00:04:30,547 --> 00:04:37,759
+On the 18th of November, the pipeline was
+almost 94% complete, according to a joint
+
+55
+00:04:37,779 --> 00:04:41,616
+statement from Presidents
+Museveni and Samia Suluhu Hassan.
+
+56
+00:04:41,916 --> 00:04:48,810
+An official later put it at 96%, saying
+the pipeline is generally ready, and is
+
+57
+00:04:48,830 --> 00:04:50,193
+under nitrogen preservation.
+
+58
+00:04:50,493 --> 00:04:56,280
+But in the autumn, pump stations three and
+four, and several electrical and security
+
+59
+00:04:56,300 --> 00:05:01,258
+systems, were still unfinished, and the
+pipeline still needs its operating permits.
+
+60
+00:05:01,558 --> 00:05:07,869
+The oil fields are behind the pipe. In
+October, Kingfisher was 90% complete.
+
+61
+00:05:07,889 --> 00:05:10,304
+Tilenga, the big one, 78%.
+
+62
+00:05:10,604 --> 00:05:16,506
+And Kingfisher alone cannot carry commercial
+production. It is expected to start at
+
+63
+00:05:16,526 --> 00:05:19,239
+only about 25,000 barrels a day.
+
+64
+00:05:19,539 --> 00:05:24,642
+A standard Suezmax tanker holds about a
+million barrels. At that rate, filling one
+
+65
+00:05:24,662 --> 00:05:26,837
+would take more than a month.
+
+66
+00:05:27,137 --> 00:05:33,300
+Uganda's own newspapers report that an
+official at the regulator said it had no
+
+67
+00:05:33,320 --> 00:05:36,391
+December activity to support
+the minister's announcement.
+
+68
+00:05:36,691 --> 00:05:41,854
+And according to unconfirmed reports,
+TotalEnergies has sought Uganda's approval for
+
+69
+00:05:41,874 --> 00:05:48,921
+about $300 million of extra spending linked
+to Uganda's 15% stake, and the two sides
+
+70
+00:05:48,941 --> 00:05:51,277
+have not agreed who pays.
+
+71
+00:05:54,397 --> 00:05:55,961
+That points to the money.
+
+72
+00:05:56,261 --> 00:06:04,056
+When the project was approved in 2022, the
+pipeline was meant to cost $3.6 billion.
+
+73
+00:06:04,076 --> 00:06:08,224
+It is now about $5.6 billion. Up 55%.
+
+74
+00:06:08,524 --> 00:06:13,973
+Finding lenders was hard. More than twenty
+international banks, including Barclays
+
+75
+00:06:13,993 --> 00:06:19,442
+and Deutsche Bank, distanced themselves
+from it, amid campaigns by climate
+
+76
+00:06:19,462 --> 00:06:19,939
+activists.
+
+77
+00:06:20,239 --> 00:06:27,561
+In March 2025, the first loans finally
+closed. They came mostly from African
+
+78
+00:06:27,581 --> 00:06:32,079
+lenders: Afreximbank, Standard
+Bank, Stanbic Uganda and KCB.
+
+79
+00:06:32,379 --> 00:06:39,178
+Meanwhile, Uganda's budget had already
+counted on oil. This year's budget assumed
+
+80
+00:06:39,198 --> 00:06:42,587
+about $380 million of petroleum revenue.
+
+81
+00:06:42,887 --> 00:06:48,525
+With production pushed to mid 2027,
+that money may not arrive in time.
+
+82
+00:06:48,825 --> 00:06:54,588
+And Uganda can't easily wait. Interest
+payments already swallow more than a quarter
+
+83
+00:06:54,608 --> 00:06:59,926
+of government revenue, and S&P says
+that share is heading towards 30%.
+
+84
+00:07:00,226 --> 00:07:06,251
+In October, the central bank raised its
+key interest rate to 12% at an emergency
+
+85
+00:07:06,271 --> 00:07:08,266
+meeting, as the shilling weakened.
+
+86
+00:07:08,566 --> 00:07:15,003
+The prize is still large. Once oil flows,
+the regulator expects the government to
+
+87
+00:07:15,023 --> 00:07:18,692
+earn between $1.5 and $2.5 billion a year.
+
+88
+00:07:21,812 --> 00:07:25,347
+But the oil has a cost that
+does not show up in the budget.
+
+89
+00:07:25,647 --> 00:07:31,770
+Rights groups say the oil fields and the
+pipeline affect more than 100,000 people in
+
+90
+00:07:31,790 --> 00:07:35,866
+Uganda and Tanzania, many of
+them farmers who lost land.
+
+91
+00:07:36,166 --> 00:07:39,686
+Some say they were offered too
+little, and pushed to accept.
+
+92
+00:07:39,986 --> 00:07:45,951
+Diana Nabiruma, of the Ugandan group
+AFIEGO, put it this way: the pipeline is not
+
+93
+00:07:45,971 --> 00:07:51,536
+just displacing people from their land, it
+is displacing them from their dignity and
+
+94
+00:07:51,556 --> 00:07:51,935
+future.
+
+95
+00:07:52,235 --> 00:07:59,507
+Inside Murchison Falls, satellite images
+show nearly 40 km of new roads built for
+
+96
+00:07:59,527 --> 00:08:00,028
+Tilenga.
+
+97
+00:08:00,328 --> 00:08:07,278
+The pipeline crosses about 230 rivers, and
+runs for around 400 km through the basin
+
+98
+00:08:07,298 --> 00:08:12,854
+of Lake Victoria, which supplies
+water and fish to millions of people.
+
+99
+00:08:13,154 --> 00:08:21,134
+Burning the oil over 25 years would
+release an estimated 379 million tonnes of
+
+100
+00:08:21,154 --> 00:08:22,277
+carbon dioxide.
+
+101
+00:08:22,577 --> 00:08:28,425
+TotalEnergies says it has kept its footprint
+in the park as small as possible, and
+
+102
+00:08:28,445 --> 00:08:31,164
+is funding new forest
+and wildlife programmes.
+
+103
+00:08:31,464 --> 00:08:38,811
+Critics have faced pressure. In 2023, United
+Nations experts condemned a pattern of
+
+104
+00:08:38,831 --> 00:08:43,344
+intimidation and harassment of
+activists opposing the project.
+
+105
+00:08:46,464 --> 00:08:50,146
+Step back, and Uganda's story
+is part of something bigger.
+
+106
+00:08:50,446 --> 00:08:56,196
+East Africa is racing to become an oil
+and gas region before the world needs less
+
+107
+00:08:56,216 --> 00:08:56,557
+oil.
+
+108
+00:08:56,857 --> 00:09:02,420
+Kenya has beaten Uganda to production,
+but its oil leaves Turkana by truck, on a
+
+109
+00:09:02,440 --> 00:09:05,025
+long road to the port of Mombasa.
+
+110
+00:09:05,325 --> 00:09:12,154
+Tanzania is still waiting for a final
+decision on a $42 billion gas export plant.
+
+111
+00:09:12,454 --> 00:09:19,374
+In West Africa, Niger finished its own
+Chinese built pipeline to Benin in 2024.
+
+112
+00:09:19,394 --> 00:09:24,826
+Within weeks, a border dispute between
+the two governments halted exports.
+
+113
+00:09:25,126 --> 00:09:28,804
+A pipeline is only as strong
+as the politics along it.
+
+114
+00:09:29,104 --> 00:09:34,586
+And the clock is ticking. An analysis by
+the energy think tank IEEFA found that if
+
+115
+00:09:34,606 --> 00:09:40,431
+the world cuts oil use faster, the value
+of Uganda's oil to the state could fall by
+
+116
+00:09:40,451 --> 00:09:42,494
+between a third and a half.
+
+117
+00:09:42,794 --> 00:09:49,457
+Uganda also wants a 60,000 barrel a day
+refinery at Hoima, so it can make its own
+
+118
+00:09:49,477 --> 00:09:54,568
+fuel instead of importing it. That plant
+still has no final investment decision.
+
+119
+00:09:57,688 --> 00:10:00,321
+So, will Uganda's oil ever flow?
+
+120
+00:10:00,621 --> 00:10:05,850
+Almost certainly, yes. The pipeline is
+nearly built, the money has been spent, and
+
+121
+00:10:05,870 --> 00:10:08,475
+every partner wants the oil to move.
+
+122
+00:10:08,775 --> 00:10:11,548
+The real questions are when, and for whom.
+
+123
+00:10:11,848 --> 00:10:18,960
+If first oil comes in mid 2027, Uganda
+will have waited more than 20 years since
+
+124
+00:10:18,980 --> 00:10:23,417
+discovery, and seen the pipeline's
+cost rise by $2 billion.
+
+125
+00:10:23,717 --> 00:10:27,870
+Its budget is already leaning
+on revenue it does not have yet.
+
+126
+00:10:28,170 --> 00:10:32,573
+And the longer the delay, the shorter the
+window to sell oil in a world trying to
+
+127
+00:10:32,593 --> 00:10:33,614
+burn less of it.
+
+128
+00:10:33,914 --> 00:10:39,226
+Uganda's leaders say oil will turn the
+country into a middle income economy.
+
+129
+00:10:39,526 --> 00:10:44,741
+Whether it does will depend less on the
+pipeline, and more on what happens to the
+
+130
+00:10:44,761 --> 00:10:47,031
+money once the oil reaches the sea.
+
+131
+00:10:47,331 --> 00:10:52,296
+If you want to follow Africa's resource
+race, subscribe to Africa Power Watch. And
+
+132
+00:10:52,316 --> 00:10:56,925
+tell us in the comments: should Uganda
+have built this pipeline at all?

@@ -91,7 +91,7 @@ def words(lines, dur=4.0, hl=(), size=118, t0=0.15, step=0.11, sub='', color=WHI
                     hu = eout(prog(t, t0 + n*step + 0.35, 0.35))
                     c.drawRect(skia.Rect.MakeXYWH(x - 10, y - sz*0.78, (ww + 20)*hu, sz*0.95), paint(accent, 0.95))
                 c.save(); c.clipRect(skia.Rect.MakeXYWH(x - 20, y - sz*1.05, ww + 40, sz*1.35))
-                text(c, wd, x, y + sz*0.9*(1 - u), sz, NAVY if key else color, 1, 'Black', safe=False, shadow=not key)
+                text(c, wd, x, y + sz*0.9*(1 - u), sz, NAVY if key else color, u**1.5, 'Black', safe=False, shadow=not key)
                 c.restore(); x += ww + sp; n += 1
         if sub:
             a = eout(prog(t, t0 + n*step + 0.3, 0.5)); text(c, sub, W/2, y0 + len(lines)*LH + 20, 36, MUTED, a, 'SemiBold', align='c')
@@ -108,8 +108,10 @@ def odometer(kick, value, sub, dur=5.0, color=GOLD, size=230, t0=0.35, roll=1.6)
         c.drawImage(card_bg(), 0, 0)
         a = eout(prog(t, 0.1, 0.4)); text(c, kick.upper(), W/2, 330, 28, GOLD, a, 'ExtraBold', 0.25, align='c', shadow=False)
         f = font(size, 'Black'); dw = tw('0', size, 'Black'); parts = [pre] + list(num)
-        total = tw(pre, size, 'Black') + sum(dw if ch.isdigit() else tw(ch, size, 'Black') for ch in num)
-        pu = prog(t, t0 + roll, 0.35); post_s = post.strip(); psz = fit(post_s, int(size*0.42), 'Black', 900)
+        post_s = post.strip(); suf = ''
+        if post_s.startswith('%'): suf, post_s = '%', post_s[1:].strip()
+        total = tw(pre, size, 'Black') + sum(dw if ch.isdigit() else tw(ch, size, 'Black') for ch in num) + (tw(suf, size, 'Black') if suf else 0)
+        pu = prog(t, t0 + roll, 0.35); psz = fit(post_s, int(size*0.42), 'Black', 900) if post_s else 10
         x = W/2 - total/2; y = 620
         text(c, pre, x, y, size, color, clamp(prog(t, t0, 0.2)), 'Black', safe=False); x += tw(pre, size, 'Black')
         for i, ch in enumerate(num):
@@ -120,10 +122,11 @@ def odometer(kick, value, sub, dur=5.0, color=GOLD, size=230, t0=0.35, roll=1.6)
                 off = (k - pos)*size*0.95; dig = str(k % 10); bl = min(1, abs(pos - k))
                 text(c, dig, x, y + off, size, color, 1 - 0.4*bl*(1 - u), 'Black', safe=False, shadow=False)
             c.restore(); x += dw
+        if suf: text(c, suf, x, y, size, color, clamp(pu*2), 'Black', safe=False)
         if post_s:
             sc = 1 + 0.6*(1 - eout(pu)); c.save(); c.translate(W/2, y + 120); c.scale(sc, sc)
             text(c, post_s, 0, 0, psz, WHITE, clamp(pu*2), 'Black', align='c', safe=False); c.restore()
-        text(c, sub, W/2, y + 210, 36, MUTED, eout(prog(t, t0 + roll + 0.4, 0.5)), 'SemiBold', align='c')
+        text(c, sub, W/2, y + (210 if post_s else 110), 36, MUTED, eout(prog(t, t0 + roll + 0.4, 0.5)), 'SemiBold', align='c')
         grain(c, t)
         if t < 0.2: c.drawRect(skia.Rect.MakeWH(W, H), paint((0, 0, 0), 1 - t/0.2))
     return d
@@ -201,17 +204,19 @@ def parallax(img_path, dur, kick='', line='', credit='', push=(1.08, 1.0), pan=(
 # ---------------- map items ----------------
 class Lift:
     """spotlight country: raised slab with soft shadow, bright rim and a light sweep"""
-    z = 6
+    z = 3
     def __init__(self, name, t0=0.4, color=GOLD, h=14): self.name, self.t0, self.c, self.h = name, t0, color, h
     def draw(self, m, c, t):
         u = eout(prog(t, self.t0, 0.9))
         if u <= 0: return
         mm, s = m._m(m._cam); cp = skia.Path(); country_path(self.name).transform(mm, cp); cp.transform(m._M)
         hh = self.h*u
+        top = skia.Path(); cp.offset(0, 0, top)
+        c.save(); c.clipPath(top, skia.ClipOp.kDifference, True)
         sp = skia.Path(); cp.offset(18*u, 26*u, sp); c.drawPath(sp, paint((0, 0, 0), 0.55*u, blur=18))
         for k in range(int(hh), 0, -2):
             q = skia.Path(); cp.offset(0, k, q); c.drawPath(q, paint((120, 86, 10), 0.9*u))
-        top = skia.Path(); cp.offset(0, 0, top)
+        c.restore()
         c.drawPath(top, paint(self.c, 0.22*u)); c.drawPath(top, paint(self.c, 0.6*u, stroke=10, blur=8)); c.drawPath(top, paint((255, 236, 170), u, stroke=3))
         sw = prog(t, self.t0 + 0.6, 1.3)
         if 0 < sw < 1:
@@ -247,3 +252,69 @@ class Flow:
             pw = tw(self.label, 30, 'Black') + 36
             c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(lx - pw/2, ly - 54, pw, 48), 6, 6), paint(NAVY, 0.88*a))
             text(c, self.label, lx, ly - 19, 30, self.c, a, 'Black', align='c', shadow=False)
+
+# ---------------- v5.1 additions ----------------
+class PipeFlow:
+    """oil moving along a polyline route (after a Route has drawn it): warm particles + a slow heat shimmer"""
+    z = 6
+    def __init__(self, way, t0, color=(255, 170, 60), n=60, speed=0.06, seed=4):
+        self.way, self.t0, self.c, self.speed = way, t0, color, speed; self.ph = np.random.default_rng(seed).random(n)
+    def draw(self, m, c, t):
+        if t < self.t0: return
+        pts = [m.P(lon, lat) for lat, lon in self.way]; seg = [math.hypot(pts[i+1][0]-pts[i][0], pts[i+1][1]-pts[i][1]) for i in range(len(pts)-1)]
+        L = sum(seg) or 1; a = eout(prog(t, self.t0, 0.6))
+        path = skia.Path(); path.moveTo(*pts[0])
+        for p in pts[1:]: path.lineTo(*p)
+        g = 0.5 + 0.5*math.sin(t*2.2)
+        c.drawPath(path, paint(self.c, (0.10 + 0.08*g)*a, stroke=26, blur=14))
+        for ph in self.ph:
+            s = ((ph + (t - self.t0)*self.speed) % 1)*L; i = 0
+            while i < len(seg) - 1 and s > seg[i]: s -= seg[i]; i += 1
+            f = s/(seg[i] or 1); x = pts[i][0] + (pts[i+1][0]-pts[i][0])*f; y = pts[i][1] + (pts[i+1][1]-pts[i][1])*f
+            c.drawCircle(x, y, 3.2, paint((255, 236, 200), 0.9*a))
+
+def pipe_section(dur=7.0, t0=0.3):
+    """cross-section of a heated, insulated, buried pipe; layers reveal one by one with callouts"""
+    def d(c, t):
+        c.drawImage(card_bg(), 0, 0)
+        text(c, 'INSIDE THE PIPE', SAFE_X + 40, 300, 28, GOLD, eout(prog(t, 0.05, 0.4)), 'ExtraBold', 0.25)
+        text(c, 'Buried · insulated · electrically heated', SAFE_X + 40, 370, 52, WHITE, eout(prog(t, 0.15, 0.5)), 'Black')
+        cx, cy = 1330, 610
+        layers = [(250, (120, 92, 60), 'Soil cover'), (190, (238, 238, 232), 'Thermal insulation'), (150, (200, 80, 40), 'Electric heat tracing'),
+                  (138, (150, 158, 168), '24-inch steel pipe'), (118, (30, 24, 18), 'Waxy crude · kept at ≈50°C')]
+        for i, (r, col, lab) in enumerate(layers):
+            u = eout(prog(t, t0 + 0.55*i, 0.5))
+            if u <= 0: continue
+            c.drawCircle(cx, cy, r*(0.85 + 0.15*u), paint(col, u))
+            if i == 2:
+                for k in range(12):
+                    ang = k*math.pi/6 + t*0.4; c.drawCircle(cx + math.cos(ang)*150, cy + math.sin(ang)*150, 9, paint((255, 120, 40), u))
+            if i == 4:
+                gl = 0.5 + 0.5*math.sin(t*3); c.drawCircle(cx, cy, 112, paint((255, 140, 40), 0.25*gl*u, blur=20))
+            ly = 470 + i*78; lx = SAFE_X + 60
+            c.drawRect(skia.Rect.MakeXYWH(lx, ly - 22, 14, 14), paint(col if i != 4 else (255, 160, 60), u))
+            text(c, lab, lx + 30, ly, 34, WHITE, u, 'Bold', shadow=False)
+        grain(c, t)
+        if t < 0.2: c.drawRect(skia.Rect.MakeWH(W, H), paint((0, 0, 0), 1 - t/0.2))
+    return d
+
+def strike_list(kick, items, dur=6.0, final=None, step=0.75, t0=0.4):
+    """deadlines appear and get struck through one after another; optional final line stays (red)"""
+    def d(c, t):
+        c.drawImage(card_bg(), 0, 0)
+        text(c, kick.upper(), W/2, 300, 28, GOLD, eout(prog(t, 0.05, 0.4)), 'ExtraBold', 0.25, align='c')
+        n = len(items); rows = n + (1 if final else 0); y0 = H/2 - (rows - 1)*45 + 20
+        for i, s in enumerate(items):
+            u = eout(prog(t, t0 + i*step, 0.35)); y = y0 + i*90
+            if u <= 0: continue
+            text(c, s, W/2, y + 20*(1 - u), 64, WHITE, u*(0.55 if prog(t, t0 + i*step + 0.45, 0.25) >= 1 else 1), 'Black', align='c')
+            sk = eout(prog(t, t0 + i*step + 0.4, 0.3)); w = tw(s, 64, 'Black') + 40
+            if sk > 0: c.drawRect(skia.Rect.MakeXYWH(W/2 - w/2, y - 26, w*sk, 8), paint(RED, 0.95))
+        if final:
+            u = eout(prog(t, t0 + n*step + 0.2, 0.4)); y = y0 + n*90
+            if u > 0:
+                sc = 1 + 0.4*(1 - u); c.save(); c.translate(W/2, y); c.scale(sc, sc)
+                text(c, final, 0, 0, 72, RED, u, 'Black', align='c', safe=False); c.restore()
+        grain(c, t)
+        if t < 0.2: c.drawRect(skia.Rect.MakeWH(W, H), paint((0, 0, 0), 1 - t/0.2))
+    return d

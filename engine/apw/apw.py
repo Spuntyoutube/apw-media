@@ -606,7 +606,7 @@ PAPER = (238, 233, 220); INK = (24, 26, 30)
 def source(kick, quote, who, dur=6.0, hl=None, size=50, q=True):
     def d(c, t):
         a = eout(prog(t, 0.05, 0.5)); body = ('“' + quote + '”') if q else quote; wgt = 'SemiBoldItalic' if q else 'SemiBold'
-        lines = wrap(body, size, wgt, W - 2*SAFE_X - 360); ph = 330 + len(lines)*size*1.32
+        lines = wrap(body, size, wgt, W - 2*SAFE_X - 500); ph = 330 + len(lines)*size*1.32
         c.save(); c.translate(W/2, H/2 + 40*(1 - a)); c.rotate(-1.2 + 0.4*t/dur); c.translate(-W/2, -H/2)
         top = (H - ph)/2; r = skia.Rect.MakeXYWH(SAFE_X + 160, top, W - 2*SAFE_X - 320, ph)
         c.drawRect(r.makeOffset(10, 16), paint((0, 0, 0), 0.5*a, blur=24)); c.drawRect(r, paint(PAPER, a)); c.drawRect(skia.Rect.MakeXYWH(r.x(), top, r.width(), 12), paint(GOLD, a))
@@ -631,7 +631,7 @@ def stamp(year, word, line, color=RED, dur=4.0, sub=''):
         if u <= 0: return
         sc = 1.9 - 0.9*eout(u); a = clamp(u*1.6); size = fit(word, 110, 'Black', 760, 0.12)
         w = tw(word, size, 'Black', 0.12) + 80
-        yw = tw(year, fit(year, 200, 'Black', W - 2*SAFE_X), 'Black'); cx = min(W - SAFE_X - w/2*1.05, max(1400, SAFE_X + 60 + yw + w/2 + 30)); c.save(); c.translate(cx, 290); c.rotate(-9); c.scale(sc, sc)
+        yw = tw(year, fit(year, 200, 'Black', W - 2*SAFE_X), 'Black'); cx = min(W - SAFE_X - w/2*1.05, max(1400, SAFE_X + 60 + yw + w/2 + 30)); cy = 290 if cx - w/2*1.05 > SAFE_X + 60 + yw + 20 else 185; c.save(); c.translate(cx, cy); c.rotate(-9); c.scale(sc, sc)
         r = skia.Rect.MakeXYWH(-w/2, -82, w, 148); c.drawRect(r, paint(color, 0.12*a)); c.drawRect(r, paint(color, 0.95*a, stroke=9))
         c.drawRect(skia.Rect.MakeXYWH(-w/2 + 14, -68, w - 28, 120), paint(color, 0.6*a, stroke=2.5))
         text(c, word, -tw(word, size, 'Black', 0.12)/2, 34, size, color, 0.95*a, 'Black', 0.12, safe=False, shadow=False); c.restore()

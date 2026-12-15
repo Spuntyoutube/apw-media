@@ -126,6 +126,27 @@ LEX = {
     'Transalloys': 'tɹˈansəlɔɪz',
     'ferrochrome': 'fˈɛɹəʊkɹəʊm',
     'Afrikaners': 'afɹɪkˈɑːnəz',     # af-ri-KAH-ners
+    'Museveni': 'mˌuːsɛvˈɛni',       # moo-seh-VEH-nee
+    'Musenero': 'mˌuːsɛnˈɛɹəʊ',      # moo-seh-NEH-roh
+    'Tilenga': 'tɪlˈɛŋɡa',           # ti-LENG-ga
+    'Hoima': 'hˈɔɪma',               # HOY-ma
+    'Kabaale': 'kabˈɑːlɛ',           # ka-BAA-leh
+    'CNOOC': 'sˈiːnuːk',             # SEE-nook
+    'EACOP': 'ˈiːəkɒp',              # EE-a-kop
+    'AFIEGO': 'afiˈeɪɡəʊ',           # a-fee-AY-go
+    'Nabiruma': 'nˌabiɹˈuːma',       # na-bi-ROO-ma
+    'Turkana': 'tɜːkˈɑːna',          # tur-KAH-na
+    'Tanga': 'tˈaŋɡa',               # TANG-ga
+    'Albertine': 'ˈalbətiːn',        # AL-ber-teen
+    'Graben': 'ɡɹˈɑːbən',            # GRAH-ben
+    'Afreximbank': 'afɹˈɛksɪmbaŋk',  # af-REX-im-bank
+    'Stanbic': 'stˈanbɪk',
+    'Suluhu': 'sulˈuːhu',            # su-LOO-hu
+    'Samia': 'sˈɑːmia',              # SAH-mia
+    'Suezmax': 'sˈuːɪzmaks',
+    'IEEFA': 'ˌaɪiːiːˈɛfeɪ',         # spelled I-E-E-F-A
+    'Mombasa': 'mɒmbˈasa',           # mom-BA-sa
+    'Benin': 'bɛnˈiːn',              # beh-NEEN
 }
 _rx = None
 def _regex():
