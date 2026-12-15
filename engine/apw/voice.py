@@ -32,6 +32,29 @@ LEX = {
     'Wagner': 'vˈɑːɡnə',
     'Ouagadougou': 'wˌɑːɡədˈuːɡuː',
     'Bishoftu': 'bɪʃˈɒftuː',
+    # Ethiopia (Amharic/Tigrinya; locals say tig-RAY, AH-bee, AH-dis AH-ba-ba)
+    'Tigray': 'tɪɡɹˈeɪ',
+    'Abiy': 'ˈɑːbiː',
+    'Ahmed': 'ˈɑːmɛd',
+    'birr': 'bˈɪə',
+    'Addis': 'ˈadɪs',
+    'Ababa': 'ˈɑːbəbə',
+    'Amhara': 'amˈɑːɹa',
+    'Oromia': 'ɒɹˈəʊmiə',
+    'Gambella': 'ɡambˈɛla',
+    'Shire': 'ʃˈiːɹeɪ',
+    'Getachew': 'ɡɛtˈɑːtʃuː',
+    'Reda': 'ɹˈɛda',
+    'Fekadu': 'fɛkˈɑːduː',
+    'Degafe': 'dɛɡˈɑːfeɪ',
+    'Djibouti': 'dʒɪbˈuːti',
+    'Eritrea': 'ˌɛɹɪtɹˈeɪə',
+    'Birikti': 'bɪɹˈɪkti',
+    'Gebremedhin': 'ɡˌɛbɹəmˈɛdhɪn',
+    'Benishangul': 'bˌɛnɪʃˈaŋɡʊl',
+    'Gumuz': 'ɡʊmˈʊz',
+    'MIDROC': 'mˈɪdɹɒk',
+    'Afreximbank': 'afɹˈɛksɪmbaŋk',
     # Sudan (Sudanese Arabic; checked against news-anchor usage)
     'Hemedti': 'hɛmˈɛdti',          # heh-MED-tee
     'Dagalo': 'dˈɑːɡaləʊ',          # DAH-ga-lo
@@ -69,6 +92,17 @@ LEX = {
     'Tenke': 'tˈɛŋkeɪ',
     'Fungurume': 'fˌʊŋɡuːɹˈuːmeɪ',
     'Gécamines': 'ʒˌeɪkamˈiːn',     # zhay-ka-MEEN (French)
+    'Kenitra': 'kɛnˈiːtɹa',          # keh-NEE-tra
+    'Tanger Med': 'tɑnʒˈeɪ mˈɛd',     # tahn-ZHAY MED
+    'Dacia': 'dˈɑːtʃə',               # DAH-cha
+    'Gotion': 'ɡˈəʊʃən',              # GO-shun
+    'Somaca': 'səmˈɑːka',             # so-MAH-ka
+    'Mehdi': 'mˈɛhdi',
+    'Tazi': 'tˈɑːzi',
+    'Citroën': 'sˈɪtɹəʊən',
+    'Topolino': 'tˌɒpəlˈiːnəʊ',
+    'Rabat': 'ɹəbˈɑːt',
+    'dirhams': 'dˈɪəɹæmz',
     'Nangaa': 'nanɡˈɑː',
     'Corneille': 'kɔːnˈeɪ',
     'Lobito': 'luːbˈiːtuː',         # Portuguese: loo-BEE-too
@@ -76,6 +110,22 @@ LEX = {
     'Engil': 'ɛnʒˈiːl',
     'Inga': 'ˈɪŋɡa',
     'KoBold': 'kˈəʊbəʊld',
+    # South Africa (Doral Accords video)
+    'Ramaphosa': 'ɹˌamapˈɔːsa',      # Venda/Zulu: ra-ma-PO-sa
+    'Lamola': 'lamˈɔːla',            # la-MO-la
+    'Roelf': 'ɹˈuːlf',               # Afrikaans oe = oo: ROOLF
+    'Meyer': 'mˈeɪə',                # Afrikaans: MAY-er
+    'Rasool': 'ɹasˈuːl',             # ra-SOOL
+    'Ebrahim': 'ˈɛbɹahiːm',
+    'AGOA': 'aɡˈəʊa',                # ah-GO-ah, as said in SA trade circles
+    'Doral': 'dˈɔːɹəl',              # DOR-al
+    'SAFTU': 'sˈaftuː',              # SAF-too
+    'Pande': 'pˈandɛ',               # Mozambican Portuguese: PAN-deh
+    'Temane': 'tɛmˈanɛ',             # teh-MAH-neh
+    'Tau': 'tˈaʊ',                   # Setswana: TOW (as in how)
+    'Transalloys': 'tɹˈansəlɔɪz',
+    'ferrochrome': 'fˈɛɹəʊkɹəʊm',
+    'Afrikaners': 'afɹɪkˈɑːnəz',     # af-ri-KAH-ners
 }
 _rx = None
 def _regex():
